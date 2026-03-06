@@ -1,0 +1,259 @@
+[
+  {
+    "id": "pa_001",
+    "scenario": "Diabetes + GLP-1 agonist request",
+    "text": "Patient is a 58-year-old male with a history of type 2 diabetes mellitus and stage 3 chronic kidney disease. Current medications include metformin 1000mg BID, lisinopril 20mg daily, and atorvastatin 40mg daily. Requesting authorization for Ozempic (semaglutide) 0.5mg weekly injection due to inadequate glycemic control (HbA1c 8.9%) despite maximum tolerated dose of metformin. Patient has BMI of 34.2. Previous trial of Jardiance discontinued due to recurrent UTIs.",
+    "entities": [
+      {
+        "text": "type 2 diabetes mellitus",
+        "type": "Disease",
+        "start": 48,
+        "end": 72
+      },
+      {
+        "text": "chronic kidney disease",
+        "type": "Disease",
+        "start": 85,
+        "end": 107
+      },
+      {
+        "text": "metformin",
+        "type": "Chemical",
+        "start": 137,
+        "end": 146
+      },
+      {
+        "text": "lisinopril",
+        "type": "Chemical",
+        "start": 159,
+        "end": 169
+      },
+      {
+        "text": "atorvastatin",
+        "type": "Chemical",
+        "start": 186,
+        "end": 198
+      },
+      {
+        "text": "Ozempic",
+        "type": "Chemical",
+        "start": 240,
+        "end": 247
+      },
+      {
+        "text": "semaglutide",
+        "type": "Chemical",
+        "start": 249,
+        "end": 260
+      },
+      {
+        "text": "metformin",
+        "type": "Chemical",
+        "start": 367,
+        "end": 376
+      },
+      {
+        "text": "Jardiance",
+        "type": "Chemical",
+        "start": 421,
+        "end": 430
+      },
+      {
+        "text": "UTIs",
+        "type": "Disease",
+        "start": 461,
+        "end": 465
+      }
+    ]
+  },
+  {
+    "id": "pa_002",
+    "scenario": "Oncology + immunotherapy",
+    "text": "Patient is a 67-year-old female diagnosed with stage IIIB non-small cell lung cancer (adenocarcinoma subtype). PD-L1 tumor proportion score is 80%. Prior treatment with carboplatin and paclitaxel resulted in disease progression after 4 cycles. Requesting authorization for pembrolizumab (Keytruda) 200mg IV every 3 weeks as first-line monotherapy given high PD-L1 expression. Patient has ECOG performance status of 1. No autoimmune disease or active hepatitis.",
+    "entities": [
+      {
+        "text": "non-small cell lung cancer",
+        "type": "Disease",
+        "start": 58,
+        "end": 84
+      },
+      {
+        "text": "adenocarcinoma",
+        "type": "Disease",
+        "start": 86,
+        "end": 100
+      },
+      {
+        "text": "carboplatin",
+        "type": "Chemical",
+        "start": 169,
+        "end": 180
+      },
+      {
+        "text": "paclitaxel",
+        "type": "Chemical",
+        "start": 185,
+        "end": 195
+      },
+      {
+        "text": "pembrolizumab",
+        "type": "Chemical",
+        "start": 273,
+        "end": 286
+      },
+      {
+        "text": "Keytruda",
+        "type": "Chemical",
+        "start": 288,
+        "end": 296
+      },
+      {
+        "text": "autoimmune disease",
+        "type": "Disease",
+        "start": 421,
+        "end": 439
+      },
+      {
+        "text": "hepatitis",
+        "type": "Disease",
+        "start": 450,
+        "end": 459
+      }
+    ]
+  },
+  {
+    "id": "pa_003",
+    "scenario": "Cardiology + PCSK9 inhibitor",
+    "text": "Patient is a 45-year-old male with familial hypercholesterolemia and premature coronary artery disease. LDL cholesterol remains elevated at 185 mg/dL despite maximum tolerated statin therapy with rosuvastatin 40mg daily and ezetimibe 10mg daily. Patient experienced severe myopathy with atorvastatin. Requesting authorization for Repatha (evolocumab) 140mg subcutaneous injection every 2 weeks to achieve LDL goal below 70 mg/dL.",
+    "entities": [
+      {
+        "text": "familial hypercholesterolemia",
+        "type": "Disease",
+        "start": 35,
+        "end": 64
+      },
+      {
+        "text": "coronary artery disease",
+        "type": "Disease",
+        "start": 79,
+        "end": 102
+      },
+      {
+        "text": "rosuvastatin",
+        "type": "Chemical",
+        "start": 196,
+        "end": 208
+      },
+      {
+        "text": "ezetimibe",
+        "type": "Chemical",
+        "start": 224,
+        "end": 233
+      },
+      {
+        "text": "myopathy",
+        "type": "Disease",
+        "start": 273,
+        "end": 281
+      },
+      {
+        "text": "atorvastatin",
+        "type": "Chemical",
+        "start": 287,
+        "end": 299
+      },
+      {
+        "text": "Repatha",
+        "type": "Chemical",
+        "start": 330,
+        "end": 337
+      },
+      {
+        "text": "evolocumab",
+        "type": "Chemical",
+        "start": 339,
+        "end": 349
+      }
+    ]
+  },
+  {
+    "id": "pa_004",
+    "scenario": "Rheumatology + biologic",
+    "text": "Patient is a 52-year-old female with moderate-to-severe rheumatoid arthritis affecting bilateral hands, wrists, and knees. Disease Activity Score (DAS28) is 5.8. Failed adequate trials of methotrexate 25mg weekly for 6 months and leflunomide 20mg daily for 4 months with persistent synovitis. Requesting authorization for Humira (adalimumab) 40mg subcutaneous injection every other week. No history of tuberculosis or active infections.",
+    "entities": [
+      {
+        "text": "rheumatoid arthritis",
+        "type": "Disease",
+        "start": 56,
+        "end": 76
+      },
+      {
+        "text": "methotrexate",
+        "type": "Chemical",
+        "start": 188,
+        "end": 200
+      },
+      {
+        "text": "leflunomide",
+        "type": "Chemical",
+        "start": 230,
+        "end": 241
+      },
+      {
+        "text": "synovitis",
+        "type": "Disease",
+        "start": 282,
+        "end": 291
+      },
+      {
+        "text": "Humira",
+        "type": "Chemical",
+        "start": 322,
+        "end": 328
+      },
+      {
+        "text": "adalimumab",
+        "type": "Chemical",
+        "start": 330,
+        "end": 340
+      },
+      {
+        "text": "tuberculosis",
+        "type": "Disease",
+        "start": 402,
+        "end": 414
+      }
+    ]
+  },
+  {
+    "id": "pa_005",
+    "scenario": "Orthopedic + imaging",
+    "text": "Patient is a 63-year-old female with chronic bilateral knee pain and clinical diagnosis of osteoarthritis. Conservative management with acetaminophen 1000mg TID, naproxen 500mg BID, and physical therapy for 12 weeks has provided insufficient relief. Weight-bearing radiographs show moderate joint space narrowing. Requesting authorization for bilateral knee MRI to evaluate for meniscal tears and assess severity of cartilage degeneration prior to consideration of total knee arthroplasty.",
+    "entities": [
+      {
+        "text": "osteoarthritis",
+        "type": "Disease",
+        "start": 91,
+        "end": 105
+      },
+      {
+        "text": "acetaminophen",
+        "type": "Chemical",
+        "start": 136,
+        "end": 149
+      },
+      {
+        "text": "naproxen",
+        "type": "Chemical",
+        "start": 162,
+        "end": 170
+      },
+      {
+        "text": "meniscal tears",
+        "type": "Disease",
+        "start": 378,
+        "end": 392
+      }
+    ]
+  }
+]
